@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# oura-desktop: private files, never commit these
+/secrets/
+/data/
+.nicegui/
+
+# Claude files, kept on this PC only
+CLAUDE.md
+CLAUDE.local.md
+/SPEC.md
+.claude/
+.mcp.json
