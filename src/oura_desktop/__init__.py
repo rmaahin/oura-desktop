@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from oura-desktop!")
+"""Reads an Oura Ring over Bluetooth and shows last night's sleep."""

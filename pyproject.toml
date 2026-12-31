@@ -5,11 +5,12 @@ description = "Oura ring desktop companion app"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "bleak>=3.1.0",
     "cryptography>=51.0.1",
 ]
 
 [project.scripts]
-oura-desktop = "oura_desktop:main"
+oura-desktop = "oura_desktop.app.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.11.21,<0.12.0"]
