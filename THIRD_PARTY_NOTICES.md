@@ -9,6 +9,8 @@ This project includes code ported from the projects below.
   `src/oura_desktop/protocol/auth.py` and `tests/test_auth.py`
 - Ported: `crates/oura-protocol/src/protocol.rs` (message encoding and four request builders) to
   `src/oura_desktop/protocol/commands.py`
+- Ported: `crates/oura-protocol/src/protocol.rs` (message parsing), `auth.rs` (login results) and `device.rs`
+  (battery), with test examples, to `src/oura_desktop/protocol/replies.py` and `tests/test_replies.py`
 
 ```text
 MIT License
